@@ -1,0 +1,16 @@
+creation_timestamp: 1776848280209
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1776848280209
+model_id: m-0408ad9163914d478efd9c3f1497b76d
+name: wine-rf-deep
+run_id: de127a19fb3e4d0684cf66885376bc37
+run_link: null
+source: models:/m-0408ad9163914d478efd9c3f1497b76d
+status: READY
+status_message: null
+storage_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-0408ad9163914d478efd9c3f1497b76d/artifacts
+user_id: null
+version: 1
+workspace: default

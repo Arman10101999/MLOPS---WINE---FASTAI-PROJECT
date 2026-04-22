@@ -1,0 +1,14 @@
+artifact_uri: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/c676eb23ca324eeeba197a385d00aac8/artifacts
+end_time: 1776848281635
+entry_point_name: ''
+experiment_id: '528188734354556708'
+lifecycle_stage: active
+run_id: c676eb23ca324eeeba197a385d00aac8
+run_name: RF-shallow
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776848280219
+status: 3
+tags: []
+user_id: armanshrivastava

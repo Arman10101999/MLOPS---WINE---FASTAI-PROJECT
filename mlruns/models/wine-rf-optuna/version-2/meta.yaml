@@ -1,0 +1,16 @@
+creation_timestamp: 1776849054045
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1776849054045
+model_id: ''
+name: wine-rf-optuna
+run_id: 8ee38df0ef9b42c18b228f1bec8738e0
+run_link: ''
+source: models:/wine-rf-optuna/1
+status: READY
+status_message: null
+storage_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-70f36c70334c43a184b19a54a49b2528/artifacts
+user_id: null
+version: 2
+workspace: default

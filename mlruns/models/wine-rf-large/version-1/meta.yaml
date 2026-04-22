@@ -1,0 +1,16 @@
+creation_timestamp: 1776848283351
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1776848283351
+model_id: m-7dc8fb63d88d41b08831ce091e1910f5
+name: wine-rf-large
+run_id: 7b203b79978e479e939d6ee83aa3631f
+run_link: null
+source: models:/m-7dc8fb63d88d41b08831ce091e1910f5
+status: READY
+status_message: null
+storage_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-7dc8fb63d88d41b08831ce091e1910f5/artifacts
+user_id: null
+version: 1
+workspace: default

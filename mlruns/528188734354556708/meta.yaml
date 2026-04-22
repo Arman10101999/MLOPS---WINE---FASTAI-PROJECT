@@ -1,0 +1,8 @@
+artifact_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708
+creation_time: 1776848276139
+experiment_id: '528188734354556708'
+last_update_time: 1776848276139
+lifecycle_stage: active
+name: wine-quality-regression
+trace_location: null
+workspace: default

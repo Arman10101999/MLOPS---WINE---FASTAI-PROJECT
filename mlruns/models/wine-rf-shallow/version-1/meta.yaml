@@ -1,0 +1,16 @@
+creation_timestamp: 1776848281630
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1776848281630
+model_id: m-9cad87598c15471e969391b38bd27138
+name: wine-rf-shallow
+run_id: c676eb23ca324eeeba197a385d00aac8
+run_link: null
+source: models:/m-9cad87598c15471e969391b38bd27138
+status: READY
+status_message: null
+storage_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-9cad87598c15471e969391b38bd27138/artifacts
+user_id: null
+version: 1
+workspace: default

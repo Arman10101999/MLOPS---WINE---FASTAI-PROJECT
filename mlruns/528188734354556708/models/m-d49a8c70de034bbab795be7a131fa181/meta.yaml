@@ -1,0 +1,10 @@
+artifact_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-d49a8c70de034bbab795be7a131fa181/artifacts
+creation_timestamp: 1776848287721
+experiment_id: '528188734354556708'
+last_updated_timestamp: 1776848288834
+model_id: m-d49a8c70de034bbab795be7a131fa181
+model_type: null
+name: model
+source_run_id: 935ce04d6aa1441f9cbf9fe6dfd36e21
+status: 2
+status_message: null

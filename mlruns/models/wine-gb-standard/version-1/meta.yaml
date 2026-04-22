@@ -1,0 +1,16 @@
+creation_timestamp: 1776848284791
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1776848284791
+model_id: m-0545162912104993aeb1abfbf3021417
+name: wine-gb-standard
+run_id: 46eff413ea2d4d9ca32c4d296c6985d2
+run_link: null
+source: models:/m-0545162912104993aeb1abfbf3021417
+status: READY
+status_message: null
+storage_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-0545162912104993aeb1abfbf3021417/artifacts
+user_id: null
+version: 1
+workspace: default

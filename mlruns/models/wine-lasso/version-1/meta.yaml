@@ -1,0 +1,16 @@
+creation_timestamp: 1776848288836
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1776848288836
+model_id: m-d49a8c70de034bbab795be7a131fa181
+name: wine-lasso
+run_id: 935ce04d6aa1441f9cbf9fe6dfd36e21
+run_link: null
+source: models:/m-d49a8c70de034bbab795be7a131fa181
+status: READY
+status_message: null
+storage_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-d49a8c70de034bbab795be7a131fa181/artifacts
+user_id: null
+version: 1
+workspace: default

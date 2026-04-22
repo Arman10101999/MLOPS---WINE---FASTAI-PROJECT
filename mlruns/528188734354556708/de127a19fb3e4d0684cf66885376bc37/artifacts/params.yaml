@@ -1,0 +1,9 @@
+data:
+  test_size: 0.2
+  val_size: 0.1
+  random_seed: 42
+  target_column: quality
+
+mlflow:
+  experiment_name: wine-quality-regression
+  tracking_uri: mlruns

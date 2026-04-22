@@ -1,0 +1,14 @@
+artifact_uri: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/935ce04d6aa1441f9cbf9fe6dfd36e21/artifacts
+end_time: 1776848288841
+entry_point_name: ''
+experiment_id: '528188734354556708'
+lifecycle_stage: active
+run_id: 935ce04d6aa1441f9cbf9fe6dfd36e21
+run_name: Lasso
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776848287658
+status: 3
+tags: []
+user_id: armanshrivastava

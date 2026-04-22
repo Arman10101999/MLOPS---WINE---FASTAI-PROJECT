@@ -1,0 +1,14 @@
+artifact_uri: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/f37c061793de45ff8d278a23f8f0a59a/artifacts
+end_time: 1776848287653
+entry_point_name: ''
+experiment_id: '528188734354556708'
+lifecycle_stage: active
+run_id: f37c061793de45ff8d278a23f8f0a59a
+run_name: Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776848286464
+status: 3
+tags: []
+user_id: armanshrivastava

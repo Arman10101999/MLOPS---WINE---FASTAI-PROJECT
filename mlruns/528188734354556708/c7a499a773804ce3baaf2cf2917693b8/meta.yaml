@@ -1,0 +1,14 @@
+artifact_uri: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/c7a499a773804ce3baaf2cf2917693b8/artifacts
+end_time: 1776848290025
+entry_point_name: ''
+experiment_id: '528188734354556708'
+lifecycle_stage: active
+run_id: c7a499a773804ce3baaf2cf2917693b8
+run_name: ElasticNet
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776848288847
+status: 3
+tags: []
+user_id: armanshrivastava

@@ -1,0 +1,16 @@
+creation_timestamp: 1776848278724
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1776848278724
+model_id: m-c65a9651a42b4f62b232295d42fdcfde
+name: wine-rf-baseline
+run_id: 638771321d2d40b5be7b78e1554163a3
+run_link: null
+source: models:/m-c65a9651a42b4f62b232295d42fdcfde
+status: READY
+status_message: null
+storage_location: /Users/armanshrivastava/MLOps/fastAI-Projects/project1-winemlops/mlruns/528188734354556708/models/m-c65a9651a42b4f62b232295d42fdcfde/artifacts
+user_id: null
+version: 1
+workspace: default
